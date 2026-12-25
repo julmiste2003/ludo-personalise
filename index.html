@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>Ludo Personnalisé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>🎲 Ludo Personnalisé</h1><p>Joue avec tes amis ou contre l’ordinateur</p></header>
+  <main>
+    <section class="panel" id="profile">
+      <h2>Ton profil</h2>
+      <label>Pseudo <input id="playerName" maxlength="18" placeholder="Ton pseudo"></label>
+      <label>Avatar
+        <select id="avatar"><option>😀</option><option>😎</option><option>🐯</option><option>⭐</option><option>👑</option></select>
+      </label>
+      <button id="saveProfile">Enregistrer le profil</button>
+      <p id="profileStatus" class="status"></p>
+    </section>
+
+    <section class="panel" id="menu">
+      <h2>Choisir un mode</h2>
+      <button id="offlineBtn">Jouer hors ligne à 4</button>
+      <div class="online">
+        <h3>Jouer en ligne</h3>
+        <button id="createRoom">Créer un salon</button>
+        <div class="join"><input id="roomCode" placeholder="Code du salon" maxlength="5"><button id="joinRoom">Rejoindre</button></div>
+        <p id="roomStatus" class="status"></p>
+      </div>
+      <div class="leader">
+        <h3>🏆 Classement</h3><button id="loadBoard">Afficher le classement</button><ol id="leaderboard"></ol>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="gamePanel">
+      <div class="gameHead"><h2>Partie</h2><button id="backMenu" class="secondary">Menu</button></div>
+      <p id="gameInfo" class="status">Choisis un mode.</p>
+      <div class="diceBox"><span id="die1">⚀</span><span id="die2">⚀</span><b id="diceTotal">Total : —</b></div>
+      <div id="board" class="board" aria-label="Plateau Ludo"></div>
+      <div id="pieces" class="pieceButtons"></div>
+      <div class="actions"><button id="rollBtn">Lancer les deux dés</button><button id="startBtn" class="hidden">Démarrer la partie</button></div>
+      <div id="chat" class="chat hidden"><h3>Chat du salon</h3><div id="messages"></div><div class="join"><input id="chatInput" placeholder="Écrire un message"><button id="sendChat">Envoyer</button></div></div>
+    </section>
+  </main>
+  <footer>Règles personnalisées : les deux dés s’additionnent, une capture possible est obligatoire, les cases protégées empêchent les captures.</footer>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

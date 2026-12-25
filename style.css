@@ -1,0 +1,15 @@
+:root{font-family:system-ui,Arial,sans-serif;color:#172033;background:#eef2ff}
+*{box-sizing:border-box}body{margin:0}header{background:#172554;color:white;text-align:center;padding:18px 12px}
+header h1{margin:0;font-size:1.5rem}header p{margin:5px 0 0;color:#dbeafe}
+main{max-width:760px;margin:16px auto;padding:0 12px}.panel{background:white;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 5px 20px #17255414}
+h2,h3{margin:0 0 12px}label{display:block;margin:10px 0;font-weight:600}input,select{display:block;width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;margin-top:5px;font:inherit}
+button{border:0;border-radius:10px;background:#2563eb;color:white;padding:12px 15px;font-weight:700;font:inherit;cursor:pointer;margin:5px 3px 5px 0}
+button:disabled{opacity:.4}.secondary{background:#64748b}.online,.leader{border-top:1px solid #e2e8f0;margin-top:16px;padding-top:14px}.join{display:flex;gap:6px;align-items:center}.join input{min-width:0;flex:1}.join button{white-space:nowrap}.status{color:#475569;min-height:22px}.hidden{display:none!important}
+.gameHead{display:flex;justify-content:space-between;align-items:center}.diceBox{display:flex;align-items:center;justify-content:center;gap:18px;background:#eff6ff;border-radius:12px;padding:12px;margin:12px 0;font-size:2rem}.diceBox b{font-size:1rem}
+.board{display:grid;grid-template-columns:repeat(11,1fr);grid-template-rows:repeat(11, min(7vw,42px));gap:2px;background:#cbd5e1;padding:5px;border-radius:12px;max-width:500px;margin:12px auto}
+.cell{background:#f8fafc;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:clamp(9px,2.6vw,15px);position:relative}
+.cell.red{background:#fecaca}.cell.green{background:#bbf7d0}.cell.yellow{background:#fef08a}.cell.blue{background:#bfdbfe}.cell.safe{outline:2px solid #64748b;outline-offset:-2px}
+.pieceButtons{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.pieceButtons button{margin:0}.actions{text-align:center;margin:12px}
+.chat{border-top:1px solid #e2e8f0;margin-top:15px;padding-top:12px}#messages{max-height:140px;overflow:auto;background:#f8fafc;padding:8px;border-radius:8px}
+footer{text-align:center;color:#64748b;padding:20px 14px;font-size:.85rem}
+@media(min-width:600px){.board{grid-template-rows:repeat(11,42px)}}
